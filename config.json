@@ -1,0 +1,14 @@
+{
+    "activity": "BOT",
+    "token": "NzAxNzU5OEQ2NTU3MzY0MzY1.XqBrZQ.O9aA5uVcRpKcLwqBv8ATsQQTYls",
+    "server": "AtomixOnline",
+    "enableRoleAssign": false,
+    "role": "BOTs",
+    "handlerInterval": 500,
+    "sqlConfig": {
+        "server": "51.77.57.28",
+        "user": "ATX.V1",
+        "password": "3qtTbgFitK7zkJYD",
+        "database": "DiscordBot"
+    }
+}
